@@ -63,15 +63,6 @@ Ser referência interna na geração de inteligência de negócio, promovendo um
 
 ---
 
-## 📈 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EverTrade-BI&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EverTrade-BI&layout=compact&theme=tokyonight" />
-</p>
-
----
-
 ## 🔥 Sequência de Contribuições
 
 <p align="center">
