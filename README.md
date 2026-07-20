@@ -45,6 +45,18 @@ Disponibilizar informações claras, confiáveis e acessíveis para transformar 
 
 Ser referência interna na geração de inteligência de negócio, promovendo uma cultura orientada por dados em toda a organização.
 
+🤝 Quer colaborar ou contratar nossas soluções?
+Estamos sempre abertos a parcerias, novos projetos e talentos!
+
+🌐 Website: (evertrade.com.br)
+
+
+
+
+
+
+
+
 ---
 
 ## 💻 Stack Tecnológica
